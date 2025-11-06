@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenvs
+venv/
+env/
+musicstore-venv/
+musicstore-venv/*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Data / outputs (keep model if you want to commit it)
+# If you plan to include model via git, DO NOT add *.joblib here
+# *.joblib

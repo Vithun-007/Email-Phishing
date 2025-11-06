@@ -1,0 +1,9 @@
+flask
+streamlit
+scikit-learn
+pandas
+numpy
+joblib
+beautifulsoup4
+requests
+scipy
